@@ -4,7 +4,5 @@
 * [Acta de 14 de Febrero de 2017](https://github.com/Arquisoft/participants1b/wiki/Acta-de-14-de-Febrero-de-2017)
 
 
-***
-
 ## Otras paginas de la wiki
 [Enlaces de interes](https://github.com/Arquisoft/participants1b/wiki/Enlaces-de-interes)
